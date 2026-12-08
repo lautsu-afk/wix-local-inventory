@@ -13,7 +13,7 @@ dd8dd7fc-ed96-81b9-a31e-4940102245ac	4523465	in_stock	2000
 c9b4986a-0f18-d9e1-0012-5ee3648f42aa	4523465	in_stock	28
 9c0e08f9-ea38-a7c6-b726-ba63668fb302	4523465	in_stock	43
 6077a62d-aace-4c35-ab73-1070551f9a0d	4523465	limited_availability	1
-b8d5029d-5c8e-02b6-8a8a-ec69f70bf6a1	4523465	in_stock	28
+b8d5029d-5c8e-02b6-8a8a-ec69f70bf6a1	4523465	in_stock	16
 36d10aa6-2eb5-48bb-8e5b-8b1807a9dfe9	4523465	limited_availability	1
 c456a366-b993-e68e-9f39-0eca847690c4	4523465	limited_availability	2
 a67bc800-e18e-ef72-4dc8-2cc7b9832cdb	4523465	in_stock	12
@@ -74,6 +74,7 @@ de27e353-73d3-8b52-11cd-ccba846c6bce_1	4523465	in_stock	4
 9728a555-0f92-9918-d207-e30042740d10_1	4523465	limited_availability	2
 e586002b-05fb-ebf9-efef-d4e99bf308ab	4523465	limited_availability	1
 2484474a-bef9-d43d-36cd-fed9361172b6	4523465	limited_availability	1
+7310ac86-75a4-f063-309a-7b980ebc567f	4523465	limited_availability	1
 af5f9aea-d99d-01d3-4a65-85211f26d741	4523465	limited_availability	1
 7fb37450-bc34-c488-98ac-368e6622c261	4523465	limited_availability	2
 9b060ea2-c7a4-2c1b-d63e-80b63ccb9a5e	4523465	limited_availability	1
@@ -84,7 +85,6 @@ af5f9aea-d99d-01d3-4a65-85211f26d741	4523465	limited_availability	1
 2199aeec-8e53-a5cb-c6c9-a713565382f6_1	4523465	limited_availability	1
 a5a547a1-a38a-c4fb-d397-43453538bf47	4523465	limited_availability	1
 f41f3245-06ef-2438-58dd-b64f66297b04	4523465	limited_availability	1
-12ff21a2-1084-30a6-c5e1-f9019fedd04c	4523465	limited_availability	1
 0643a950-2f07-3424-2a04-7bbdccad2266	4523465	limited_availability	1
 6c093e45-c558-3a40-adcf-104a85158366	4523465	limited_availability	1
 a8ae67e0-c7a8-434d-b08f-66502adedbbe	4523465	limited_availability	1
