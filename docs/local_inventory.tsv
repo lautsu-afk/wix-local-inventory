@@ -45,7 +45,7 @@ ee09f99f-174d-44bf-873a-a6a527d82a54	4523465	limited_availability	1
 0d70b3ba-9eb2-4912-b8f2-4a5c7e440f08	4523465	limited_availability	1
 7df31696-ef0c-42e3-8925-914b5b26d396	4523465	limited_availability	1
 319617a7-d74a-4ec4-addc-043538ab1168	4523465	in_stock	11
-ced32f79-68e5-414b-a794-e20de46f324c	4523465	in_stock	148
+ced32f79-68e5-414b-a794-e20de46f324c	4523465	in_stock	120
 1cbb0188-a3d4-bcfb-9b04-7291593d8669	4523465	limited_availability	1
 1770beac-31f8-ecb1-0fb6-1da8aee2d5b4	4523465	limited_availability	1
 0627a616-52bd-4daa-3f8f-ada0eb4cba15_0	4523465	in_stock	18
@@ -130,13 +130,12 @@ b49a037a-40f4-42ab-9a45-ed0ca448b25a	4523465	limited_availability	1
 be1ee7d7-96b6-8ea4-6ad9-32bc9f08c2a8_0	4523465	in_stock	123
 53e6d75c-9015-d0ad-4043-df825608b4f6_0	4523465	in_stock	50
 4de807ea-e67f-71bc-44f7-8fb7afc39dd1_0	4523465	in_stock	345
-4de807ea-e67f-71bc-44f7-8fb7afc39dd1_1	4523465	in_stock	150
+4de807ea-e67f-71bc-44f7-8fb7afc39dd1_1	4523465	in_stock	50
 4de807ea-e67f-71bc-44f7-8fb7afc39dd1_2	4523465	in_stock	45
 82fd7bda-9403-d142-126d-78dbe6c7059c_0	4523465	in_stock	41
 3ec87994-f541-a6d6-9f5e-d7f3fc9f888e_0	4523465	in_stock	267
 3ec87994-f541-a6d6-9f5e-d7f3fc9f888e_1	4523465	in_stock	42
 42f2d3b4-ddea-9b3e-1e1f-dac214bc0650_0	4523465	in_stock	14
-08660e5a-7eb2-3f8e-08ff-ee4cb190cb54_0	4523465	in_stock	58
 fc290c3d-c41e-4530-8c28-9eb58e779847	4523465	limited_availability	1
 1dc6ab7a-e7fd-445a-a0f8-dc05115e2272	4523465	in_stock	3
 19aeba13-cf66-4e94-8057-b27e32bcdd7a	4523465	limited_availability	2
@@ -230,7 +229,6 @@ acb82aa8-6c99-0116-5d9a-88dedc88b52c	4523465	limited_availability	1
 11c32e51-0fb1-4a8a-8c36-5385e96d88a1	4523465	limited_availability	1
 94a93c6d-e37c-22d8-651b-be6251a1be1d	4523465	limited_availability	1
 7d951cdb-38ef-467f-8be7-8fd1a0e7c88d	4523465	in_stock	50
-c9c5c94d-d588-cb38-4451-eeab6e66cf89	4523465	limited_availability	1
 dac5c559-7e1a-4d4f-b484-2e677cb77bde	4523465	limited_availability	1
 7ba483b5-0c87-4a60-9c84-9d18ce901755	4523465	limited_availability	2
 9f9440cf-f89c-45ef-829c-a1284ad33944	4523465	limited_availability	2
